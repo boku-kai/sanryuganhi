@@ -1,0 +1,92 @@
+{
+ "id": "w204",
+ "repo": "sanryuganhi",
+ "repository": "https://github.com/boku-kai/sanryuganhi",
+ "title": "爨龍顔碑",
+ "writer": "",
+ "script": "楷書",
+ "era": "南朝宋",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:GT05096_%E5%AE%8B%E6%95%85%E9%BE%99%E9%AA%A7%E5%B0%86%E5%86%9B%E6%8A%A4%E9%95%87%E8%9B%AE%E6%A0%A1%E5%B0%89%E5%AE%81%E5%B7%9E%E5%88%BA%E5%8F%B2%E9%82%9B%E9%83%BD%E5%8E%BF%E4%BE%AF%E7%88%A8%E4%BD%BF%E5%90%9B%E4%B9%8B%E7%A2%91_%E7%A2%91-458%E5%B9%B4%EF%BC%88%E5%AE%8B%EF%BC%88%E5%8D%97%E6%9C%9D%EF%BC%89%E5%A4%A7%E6%98%8E%E4%BA%8C%E5%B9%B4%E4%B9%9D%E6%9C%88%EF%BC%89-%E4%BA%91%E5%8D%97%E9%99%86%E8%89%AF%E5%8E%BF%E8%96%9B%E5%AE%98%E5%A0%A1%E6%96%97%E9%98%81%E5%AF%BA.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/be/GT05096_%E5%AE%8B%E6%95%85%E9%BE%99%E9%AA%A7%E5%B0%86%E5%86%9B%E6%8A%A4%E9%95%87%E8%9B%AE%E6%A0%A1%E5%B0%89%E5%AE%81%E5%B7%9E%E5%88%BA%E5%8F%B2%E9%82%9B%E9%83%BD%E5%8E%BF%E4%BE%AF%E7%88%A8%E4%BD%BF%E5%90%9B%E4%B9%8B%E7%A2%91_%E7%A2%91-458%E5%B9%B4%EF%BC%88%E5%AE%8B%EF%BC%88%E5%8D%97%E6%9C%9D%EF%BC%89%E5%A4%A7%E6%98%8E%E4%BA%8C%E5%B9%B4%E4%B9%9D%E6%9C%88%EF%BC%89-%E4%BA%91%E5%8D%97%E9%99%86%E8%89%AF%E5%8E%BF%E8%96%9B%E5%AE%98%E5%A0%A1%E6%96%97%E9%98%81%E5%AF%BA.jpg",
+   "width": 4604,
+   "height": 9517,
+   "license": "Public domain",
+   "artist": "爨道庆作文",
+   "credit": "http://dlib.cafa.edu.cn/rubbing/item/3639-",
+   "description": "​GT05096 宋故龙骧将军护镇蛮校尉宁州刺史邛都县侯爨使君之碑 碑-458年（宋（南朝）大明二年九月）-云南陆良县薛官堡斗阁寺",
+   "date": "刻年：458年（宋（南朝）大明二年九月）拓年：清末"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:GT05097_%E5%AE%8B%E6%95%85%E9%BE%99%E9%AA%A7%E5%B0%86%E5%86%9B%E6%8A%A4%E9%95%87%E8%9B%AE%E6%A0%A1%E5%B0%89%E5%AE%81%E5%B7%9E%E5%88%BA%E5%8F%B2%E9%82%9B%E9%83%BD%E5%8E%BF%E4%BE%AF%E7%88%A8%E4%BD%BF%E5%90%9B%E4%B9%8B%E7%A2%91%EF%BC%88%E9%98%B4%EF%BC%89_%E7%A2%91-458%E5%B9%B4%EF%BC%88%E5%AE%8B%EF%BC%88%E5%8D%97%E6%9C%9D%EF%BC%89%E5%A4%A7%E6%98%8E%E4%BA%8C%E5%B9%B4%E4%B9%9D%E6%9C%88%EF%BC%89-%E4%BA%91%E5%8D%97%E9%99%86%E8%89%AF%E5%8E%BF%E8%96%9B%E5%AE%98%E5%A0%A1%E6%96%97%E9%98%81%E5%AF%BA.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/7/73/GT05097_%E5%AE%8B%E6%95%85%E9%BE%99%E9%AA%A7%E5%B0%86%E5%86%9B%E6%8A%A4%E9%95%87%E8%9B%AE%E6%A0%A1%E5%B0%89%E5%AE%81%E5%B7%9E%E5%88%BA%E5%8F%B2%E9%82%9B%E9%83%BD%E5%8E%BF%E4%BE%AF%E7%88%A8%E4%BD%BF%E5%90%9B%E4%B9%8B%E7%A2%91%EF%BC%88%E9%98%B4%EF%BC%89_%E7%A2%91-458%E5%B9%B4%EF%BC%88%E5%AE%8B%EF%BC%88%E5%8D%97%E6%9C%9D%EF%BC%89%E5%A4%A7%E6%98%8E%E4%BA%8C%E5%B9%B4%E4%B9%9D%E6%9C%88%EF%BC%89-%E4%BA%91%E5%8D%97%E9%99%86%E8%89%AF%E5%8E%BF%E8%96%9B%E5%AE%98%E5%A0%A1%E6%96%97%E9%98%81%E5%AF%BA.jpg",
+   "width": 4334,
+   "height": 6687,
+   "license": "Public domain",
+   "artist": "爨道庆作文",
+   "credit": "http://dlib.cafa.edu.cn/rubbing/item/3640-",
+   "description": "​GT05097 宋故龙骧将军护镇蛮校尉宁州刺史邛都县侯爨使君之碑（阴） 碑-458年（宋（南朝）大明二年九月）-云南陆良县薛官堡斗阁寺",
+   "date": "刻年：458年（宋（南朝）大明二年九月）拓年：清末"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w204",
+   "title": "爨龍顔碑 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:GT05096_%E5%AE%8B%E6%95%85%E9%BE%99%E9%AA%A7%E5%B0%86%E5%86%9B%E6%8A%A4%E9%95%87%E8%9B%AE%E6%A0%A1%E5%B0%89%E5%AE%81%E5%B7%9E%E5%88%BA%E5%8F%B2%E9%82%9B%E9%83%BD%E5%8E%BF%E4%BE%AF%E7%88%A8%E4%BD%BF%E5%90%9B%E4%B9%8B%E7%A2%91_%E7%A2%91-458%E5%B9%B4%EF%BC%88%E5%AE%8B%EF%BC%88%E5%8D%97%E6%9C%9D%EF%BC%89%E5%A4%A7%E6%98%8E%E4%BA%8C%E5%B9%B4%E4%B9%9D%E6%9C%88%EF%BC%89-%E4%BA%91%E5%8D%97%E9%99%86%E8%89%AF%E5%8E%BF%E8%96%9B%E5%AE%98%E5%A0%A1%E6%96%97%E9%98%81%E5%AF%BA.jpg",
+   "credit": "Wikimedia Commons 「GT05096 宋故龙骧将军护镇蛮校尉宁州刺史邛都县侯爨使君之碑 碑-458年（宋（南朝）大明二年九月）-云南陆良县薛官堡斗阁寺.jpg」 爨道庆作文 / Public domain、「GT05097 宋故龙骧将军护镇蛮校尉宁州刺史邛都县侯爨使君之碑（阴） 碑-458年（宋（南朝）大明二年九月）-云南陆良县薛官堡斗阁寺.jpg」 爨道庆作文 / Public domain",
+   "frames": [
+    {
+     "file": "books/cm-w204/images/001.jpg",
+     "thumb": "books/cm-w204/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 4604,
+     "height": 9517,
+     "rect": [
+      1650,
+      60,
+      1220,
+      840
+     ]
+    },
+    {
+     "file": "books/cm-w204/images/001.jpg",
+     "thumb": "books/cm-w204/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 4604,
+     "height": 9517,
+     "rect": [
+      20,
+      900,
+      4550,
+      8530
+     ]
+    },
+    {
+     "file": "books/cm-w204/images/002.jpg",
+     "thumb": "books/cm-w204/thumbs/002.jpg",
+     "page": "002.jpg",
+     "width": 4334,
+     "height": 6687,
+     "rect": [
+      160,
+      60,
+      4010,
+      6330
+     ]
+    }
+   ]
+  }
+ ]
+}
